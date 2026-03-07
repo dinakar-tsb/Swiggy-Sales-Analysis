@@ -13,7 +13,7 @@ print(df.tail())
 
 # Metadata
 print("No of rows:", df.shape[0])
-print("No of fiels:", df.shape[1])
+print("No of fields:", df.shape[1])
 print(df.info())
 
 # Data types
@@ -212,4 +212,5 @@ plt.xlabel("Week")
 plt.ylabel("Revenue (INR)")
 plt.tight_layout()
 plt.show() 
+
 
